@@ -1,1 +1,1 @@
-https://www.figma.com/file/QWSYOFdDveD1AOXLptqVnz/Login%2FSign-Up-Page-(Community)?type=design&node-id=0-1&mode=design&t=U9aYOfsB0rybEkK4-0
+https://www.figma.com/file/QWSYOFdDveD1AOXLptqVnz/Login%2FSign-Up-Page-(Community)?type=design&node-id=0-1&mode=design&t=g2FuPM7rZCpBUrsC-0
